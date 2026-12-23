@@ -1,6 +1,5 @@
 "use strict";
 
-// Fonctions (référence de la diapositive du cours à compléter).
 // Chaque fonction affiche la valeur demandée avec console.log().
 
 function f1() {
